@@ -1,0 +1,89 @@
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: normal;
+}
+
+.autocomplete {
+  max-width: 661px;
+  margin: 0 auto;
+  background-color: #C4C4C4;
+  height: 100vh;
+}
+
+.autocomplete__wrap {
+  padding: 62px 84px 72px 77px;
+  width: 100%;
+}
+
+.autocomplete__search {
+  width: 100%;
+  border: none;
+  outline: none;
+  height: 61px;
+  border-radius: 1px;
+  padding: 13px;
+  font-size: 30px;
+
+}
+
+.autocomplete__search:focus {
+  box-shadow: 0 0 10px 1px #7e7e7e;
+  outline: 1px solid #807e7e;
+}
+
+.resultSearch {
+  background-color: #e0e0e0;
+  transition: all 0.3s ease;
+  font-size: 30px;
+
+}
+.resultSearch__item {
+  border: 1px solid #000000;
+  padding: 7px;
+  overflow: hidden;
+}
+
+.resultSearch__item:hover {
+  background-color: #66ccfc;
+}
+
+.autocomplete__cards {
+  margin-top: 45px;
+}
+
+.choice-card {
+  position: relative;
+  background-color: #E27BEB;
+  padding: 8px 16px;
+  border: 1px solid #000000;
+  font-size: 24px;
+  overflow: hidden;
+}
+
+.close {
+  position: absolute;
+  top: 50%;
+  right: 34px;
+  height: 48px;
+  width: 38px;
+  background-color: transparent;
+
+}
+
+.close__line {
+  position: absolute;
+  display: inline-block;
+  background-color: #FF0000;
+  height: 4px;
+  width: 42px;
+  text-align: center;
+  transform: translate(16px) rotate(45deg);
+
+}
+
+.close__line:nth-child(2) {
+    transform: translate(16px) rotate(-45deg);
+}
+
+
